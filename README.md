@@ -6,6 +6,8 @@
 
 An entry for the make.fun bounty "Delete Prod, Say Please":
 https://make.fun/c/u-neon-autonomous-delete-prod-say-please-af4c2ea9
+(bounty page:
+https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 
 ## The note
 
